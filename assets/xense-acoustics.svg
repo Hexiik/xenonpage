@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title description">
+  <title id="title">XENSE — sound around a wall</title>
+  <desc id="description">A top-down floor plan of two rooms. A dotted direct sound path passes through the dividing wall and is muffled. A cyan path travels through the opening at the right and reaches the listener.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#111719"/><stop offset="1" stop-color="#0b1011"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5L1 9" fill="none" stroke="#9cddd8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="directArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5L1 9" fill="none" stroke="#849397" stroke-width="1.8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="620" rx="22" fill="url(#background)"/>
+  <!-- A distinct two-room plan with a horizontal dividing wall. -->
+  <path d="M74 60H1126V528H74Z" fill="#121a1b" stroke="#889998" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 295H874M1010 295H1124" stroke="#859391" stroke-width="12" stroke-linecap="square"/>
+  <path d="M876 287V303M1008 287V303" stroke="#bdcac8" stroke-width="2"/>
+  <path d="M921 272H963M921 319H963" stroke="#477c79" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <!-- Origin pulses -->
+  <g fill="none" stroke="#9cddd8" stroke-width="1.4">
+    <circle cx="236" cy="170" r="31" opacity=".34"/>
+    <circle cx="236" cy="170" r="52" opacity=".17"/>
+    <circle cx="236" cy="170" r="73" opacity=".08"/>
+  </g>
+  <!-- The shorter path is occluded; the clearer route crosses the doorway. -->
+  <path d="M247 175L722 435" fill="none" stroke="#849397" stroke-width="2.5" stroke-dasharray="5 9" stroke-linecap="round" marker-end="url(#directArrow)"/>
+  <path d="M246 167L940 295L741 435" fill="none" stroke="#9cddd8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="236" cy="170" r="8" fill="#9cddd8"/>
+  <circle cx="734" cy="443" r="10" fill="#f3f5ef"/>
+  <circle cx="734" cy="443" r="19" fill="none" stroke="#f3f5ef" opacity=".17"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#dbe5e1">
+    <text x="236" y="100" text-anchor="middle" font-weight="600">Sound source</text>
+    <text x="734" y="488" text-anchor="middle" font-weight="600">Listener</text>
+    <text x="444" y="272" fill="#aebdbd">Direct · muffled</text>
+    <text x="635" y="192" fill="#aee2de">Via doorway</text>
+    <text x="345" y="329" fill="#b9c3c0" font-size="18">Solid wall</text>
+    <text x="943" y="354" text-anchor="middle" fill="#b8d5d1" font-size="18">Open doorway</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#aebbb8">
+    <path d="M74 574H115" stroke="#9cddd8" stroke-width="3" stroke-linecap="round"/><text x="126" y="580">Clearer path</text>
+    <path d="M335 574H376" stroke="#849397" stroke-width="2.5" stroke-dasharray="5 7"/><text x="387" y="580">Obstructed path</text>
+    <text x="1124" y="580" text-anchor="end" fill="#768986">XENSE · acoustic concept</text>
+  </g>
+</svg>
